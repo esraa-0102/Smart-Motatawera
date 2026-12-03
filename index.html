@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>El Motatawera</title>
+  <!-- أيقونة الموقع في تبويب المتصفح -->
+  <link rel="icon" type="image/png" href="logo-mark-white.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Cairo', sans-serif Archivo Black;
+      background: #ffffff;
+      min-height: 100vh;
+      color: #1a1a1a;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 40px 24px 30px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* لوجو الخلفية الكبير */
+    .bg-logo {
+      position: fixed;
+      bottom: -60px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0.06;
+      width: 420px;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .bg-logo img {
+      width: 100%;
+      height: auto;
+    }
+
+    /* القسم العلوي - اللوجو والاسم */
+    .top-section {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 1;
+      margin-top: 20px;
+    }
+
+    .logo-svg {
+      width: 180px;
+      height: auto;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 4px 12px rgba(138,21,25,0.2));
+      object-fit: contain;
+    }
+
+    .app-name {
+      font-size: 30px;
+      font-weight: 900;
+      color: #1a1a1a;
+      letter-spacing: 2px;
+      margin-bottom: 4px;
+    }
+
+    .app-name span { color: #8A1519; }
+
+    .institute-name {
+      font-size: 13px;
+      color: #8A1519;
+      opacity: 0.75;
+      margin-bottom: 6px;
+    }
+
+    /* القسم الأوسط - الفيتشرز */
+    .middle-section {
+      z-index: 1;
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .section-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: #8A1519;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .section-title::after {
+      content: '';
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, #f0c0c0, transparent);
+    }
+
+    .features {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .feature {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      background: #fdf5f5;
+      border-right: 3px solid #8A1519;
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 13px;
+      color: #333;
+      box-shadow: 0 2px 8px rgba(138,21,25,0.06);
+      transition: transform 0.2s;
+    }
+
+    .feature:hover {
+      transform: translateX(-4px);
+    }
+
+    .feature-icon { font-size: 19px; flex-shrink: 0; }
+
+    /* القسم السفلي - زرار التحميل */
+    .bottom-section {
+      z-index: 1;
+      width: 90%;
+      max-width: 350px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .download-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: #8A1519;
+      color: #fff;
+      text-decoration: none;
+      padding: 14px 0;
+      border-radius: 16px;
+      font-size: 18px;
+      font-weight: 800;
+      font-family: 'Cairo', sans-serif;
+      width: 100%;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      box-shadow: 0 8px 24px rgba(138,21,25,0.35);
+      border: none;
+      position: relative;
+      overflow: hidden;
+      margin-top: 20px;
+    }
+
+    .download-btn::before {
+      content: '';
+      position: absolute;
+      top: 0; left: -100%;
+      width: 60%;
+      height: 100%;
+      background: rgba(255,255,255,0.1);
+      transform: skewX(-20deg);
+      transition: left 0.4s;
+    }
+
+    .download-btn:hover::before { left: 150%; }
+
+    .download-btn:hover {
+      background: #6e1014;
+      box-shadow: 0 12px 32px rgba(138,21,25,0.5);
+      transform: translateY(-2px);
+    }
+
+    .info {
+      margin-top: 10px;
+      font-size: 11px;
+      color: #bbb;
+    }
+
+    .footer {
+      margin-top: 20px;
+      font-size: 11px;
+      color: #ccc;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- لوجو الخلفية -->
+  <div class="bg-logo">
+    <img src="logo-mark-white.png" alt="El Motatawera Background Logo" />
+  </div>
+
+  <!-- القسم العلوي -->
+  <div class="top-section">
+    <img src="logo-mark-white.png" alt="El Motatawera Logo" class="logo-svg" />
+
+    <div class="app-name">El <span>Motatawera</span></div>
+    <div class="institute-name">المعهد العالي للدراسات المتطورة بالهرم</div>
+  </div>
+
+  <!-- القسم الأوسط -->
+  <div class="middle-section">
+    <div class="section-title">مميزات التطبيق</div>
+    <div class="features">
+      <div class="feature">
+        <span class="feature-icon">📚</span>
+        <span>إدارة المواد والجداول الدراسية</span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">👩‍🎓</span>
+        <span>متابعة الطلاب والأساتذة</span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📝</span>
+        <span>الامتحانات والنتائج والواجبات</span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">🔔</span>
+        <span>إشعارات وإعلانات فورية</span>
+      </div>
+      <div class="feature">
+        <span class="feature-icon">📊</span>
+        <span>لوحة تحكم لكل دور (طالب / أستاذ / أدمن)</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- القسم السفلي -->
+  <div class="bottom-section">
+    <a class="download-btn" href="https://github.com/esraa-0102/Smart-Motatawera/raw/main/app-arm64-v8a-release.apk" download>
+      ⬇️ تحميل التطبيق
+    </a>
+
+    <div class="footer">مشروع تخرج • قسم نظم معلومات الأعمال • 2026-2027</div>
+  </div>
+
+</body>
+</html>

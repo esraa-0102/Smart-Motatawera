@@ -8,14 +8,17 @@
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 215'%3E%3Cpolygon points='102,15 22,195 102,76 182,195' fill='%239E1B1E'/%3E%3Cpolygon points='198,15 118,195 198,76 278,195' fill='%239E1B1E'/%3E%3Ccircle cx='150' cy='164' r='12' fill='%239E1B1E'/%3E%3Ccircle cx='150' cy='187' r='7.5' fill='%239E1B1E'/%3E%3Ccircle cx='150' cy='204' r='4.5' fill='%239E1B1E'/%3E%3C/svg%3E" />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet"/>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,opsz,wght@0,18..144,300..900;1,18..144,300..900&display=swap" rel="stylesheet">
   <style>
-* { margin: 0; padding: 0;
-   box-sizing: border-box; }
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
 
     body {
-      font-family: 'Cairo', sans-serif Archivo Black;
+      font-family: 'Cairo', sans-serif;
       background: #ffffff;
       min-height: 100vh;
       color: #1a1a1a;
@@ -25,7 +28,7 @@
       justify-content: space-between;
       padding: 40px 24px 30px;
       position: relative;
-      overflow: hidden;
+      overflow-x: hidden;
     }
 
     /* لوجو الخلفية الكبير */
@@ -46,14 +49,14 @@
       flex-direction: column;
       align-items: center;
       z-index: 1;
-      margin-top: 20px;
+      margin-top: 12px;
     }
 
     .logo-svg {
       width: 160px;
       height: 145px;
       margin-bottom: 10px;
-      filter: drop-shadow(0 4px 12px rgba(138,21,25,0.2));
+      filter: drop-shadow(0 4px 12px rgba(138, 21, 25, 0.2));
     }
 
     .app-name {
@@ -64,23 +67,24 @@
       margin-bottom: 4px;
     }
 
-    .app-name span { color: #8A1519; }
+    .app-name span {
+      color: #8A1519;
+    }
 
     .institute-name {
       font-size: 13px;
       color: #8A1519;
-      opacity: 0.75;
+      opacity: 0.8;
       margin-bottom: 6px;
+      text-align: center;
     }
-
-    /* النقاط الثلاثة زي الـ Splash */
-  
 
     /* القسم الأوسط - الفيتشرز */
     .middle-section {
       z-index: 1;
       width: 100%;
       max-width: 400px;
+      margin: 18px 0;
     }
 
     .section-title {
@@ -116,7 +120,7 @@
       padding: 11px 14px;
       font-size: 13px;
       color: #333;
-      box-shadow: 0 2px 8px rgba(138,21,25,0.06);
+      box-shadow: 0 2px 8px rgba(138, 21, 25, 0.06);
       transition: transform 0.2s;
     }
 
@@ -124,13 +128,16 @@
       transform: translateX(-4px);
     }
 
-    .feature-icon { font-size: 19px; flex-shrink: 0; }
+    .feature-icon {
+      font-size: 19px;
+      flex-shrink: 0;
+    }
 
     /* القسم السفلي - زرار التحميل */
     .bottom-section {
       z-index: 1;
-      width: 90%;
-      max-width: 350px;
+      width: 95%;
+      max-width: 380px;
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -144,50 +151,69 @@
       background: #8A1519;
       color: #fff;
       text-decoration: none;
-      padding: 14px 0;
+      padding: 14px 18px;
       border-radius: 16px;
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       font-family: 'Cairo', sans-serif;
       width: 100%;
       cursor: pointer;
       transition: all 0.3s ease;
-      box-shadow: 0 8px 24px rgba(138,21,25,0.35);
+      box-shadow: 0 8px 24px rgba(138, 21, 25, 0.35);
       border: none;
       position: relative;
       overflow: hidden;
-      margin-top: 20px;
+      margin-top: 8px;
+      text-align: center;
     }
 
     .download-btn::before {
       content: '';
       position: absolute;
-      top: 0; left: -100%;
+      top: 0;
+      left: -100%;
       width: 60%;
       height: 100%;
-      background: rgba(255,255,255,0.1);
+      background: rgba(255, 255, 255, 0.12);
       transform: skewX(-20deg);
       transition: left 0.4s;
     }
 
-    .download-btn:hover::before { left: 150%; }
+    .download-btn:hover::before {
+      left: 150%;
+    }
 
     .download-btn:hover {
       background: #6e1014;
-      box-shadow: 0 12px 32px rgba(138,21,25,0.5);
+      box-shadow: 0 12px 32px rgba(138, 21, 25, 0.5);
       transform: translateY(-2px);
     }
 
     .info {
       margin-top: 10px;
       font-size: 11px;
-      color: #bbb;
+      color: #666;
+      text-align: center;
+    }
+
+    .sha-box {
+      margin-top: 8px;
+      padding: 8px 10px;
+      width: 100%;
+      background: #f9f9f9;
+      border: 1px solid #ececec;
+      border-radius: 10px;
+      font-size: 10px;
+      color: #555;
+      text-align: center;
+      word-break: break-all;
+      direction: ltr;
     }
 
     .footer {
-      margin-top: 20px;
+      margin-top: 18px;
       font-size: 11px;
-      color: #ccc;
+      color: #888;
       text-align: center;
     }
   </style>
@@ -199,7 +225,6 @@
     <svg viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg">
       <polygon points="102,15 22,195 102,76 182,195" fill="#9E1B1E"/>
       <polygon points="198,15 118,195 198,76 278,195" fill="#9E1B1E"/>
-      
     </svg>
   </div>
 
@@ -208,13 +233,10 @@
     <svg class="logo-svg" viewBox="0 0 300 215" xmlns="http://www.w3.org/2000/svg">
       <polygon points="102,15 22,195 102,76 182,195" fill="#9E1B1E"/>
       <polygon points="198,15 118,195 198,76 278,195" fill="#9E1B1E"/>
-     
     </svg>
 
     <div class="app-name">El <span>Motatawera</span></div>
     <div class="institute-name">المعهد العالي للدراسات المتطورة بالهرم</div>
-
-
   </div>
 
   <!-- القسم الأوسط -->
@@ -246,10 +268,12 @@
 
   <!-- القسم السفلي -->
   <div class="bottom-section">
-  <a href="https://github.com/esraa-0102/Smart-Motatawera/releases/download/v1.0.0/app-arm64-v8a-release.apk" download>
-  تحميل تطبيق المتطورة الذكية (APK)
-</a>
-
+    <a class="download-btn" href="https://github.com/esraa-0102/Smart-Motatawera/releases/download/v1.0.0/app-arm64-v8a-release.apk" download>
+      <span>⬇️</span>
+      <span>تحميل تطبيق المتطورة الذكية (APK)</span>
+    </a>
+    <div class="info">الإصدار v1.0.0 • Android (arm64-v8a)</div>
+    <div class="sha-box">SHA-256: 400efd17c01df9030f76f86f77ff8da26810e0532b5d5959db7d27262822d48f</div>
     <div class="footer">مشروع تخرج • قسم نظم معلومات الأعمال • 2026-2027</div>
   </div>
 
